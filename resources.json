@@ -3,12 +3,41 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "For Real Performance Gains with AI, Start by Mapping Your Workflows",
+      "url": "https://hbr.org/2026/11/for-real-performance-gains-with-ai-start-by-mapping-your-workflows",
+      "source": "Harvard Business Review (November–December 2026 issue)",
+      "date": "2026-11",
+      "why": "Research across 515 companies found that seeing concrete examples of how other firms redesigned their workflows helped them find where AI actually pays off; a useful nudge to map the work before picking tools.",
+      "tags": [
+        "workflows",
+        "managers",
+        "aspiring",
+        "smb"
+      ],
+      "new": true,
+      "added": "2026-11-29"
+    },
+    {
+      "title": "How to redesign management for the agentic enterprise",
+      "url": "https://www.deloitte.com/ca/en/services/consulting/perspectives/redesigning-management-layers-for-ai.html",
+      "source": "Deloitte Canada",
+      "date": "2026-11-05",
+      "why": "Argues that as AI makes information easier to reach, the judgment, accountability, and coordination managers provide matter more, and suggests redesigning management roles around outcomes and decisions.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "new": true,
+      "added": "2026-11-29"
+    },
     {
       "title": "Four Habits of Tech-Savvy Leaders",
       "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
@@ -48,7 +77,6 @@
         "managers",
         "workflows"
       ],
-      "new": true,
       "added": "2026-11-22"
     },
     {
@@ -62,7 +90,6 @@
         "managers",
         "aspiring"
       ],
-      "new": true,
       "added": "2026-11-22"
     },
     {
@@ -77,32 +104,6 @@
         "aspiring"
       ],
       "added": "2026-11-18"
-    },
-    {
-      "title": "Why Even Your Best Employees Override AI Systems That Work",
-      "url": "https://hbr.org/2026/11/why-even-your-best-employees-override-ai-systems-that-work",
-      "source": "Harvard Business Review (Das Narayandas)",
-      "date": "2026-11",
-      "why": "Argues that people override working AI tools when they don't trust how the organization will back their decisions, so leaders need to redesign governance and accountability, not just deploy the system.",
-      "tags": [
-        "leadership",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-11-16"
-    },
-    {
-      "title": "Increase your personal productivity in an AI-enabled workspace",
-      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/increase-your-personal-productivity-ai-enabled-workspace",
-      "source": "MIT Sloan (Robert Pozen and Renee Fry)",
-      "date": "2026-11-03",
-      "why": "A simple delegation rule for deciding which tasks to keep, template with review, hand off for a quick draft, or automate, plus a reminder that AI gets work to about 70% and your judgment finishes it.",
-      "tags": [
-        "workflows",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-11-15"
     }
   ],
   "workflows": [
@@ -1987,6 +1988,36 @@
       "added": "2026-11-09",
       "archived_date": "2026-11-28",
       "archived_from": "industries"
+    },
+    {
+      "title": "Increase your personal productivity in an AI-enabled workspace",
+      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/increase-your-personal-productivity-ai-enabled-workspace",
+      "source": "MIT Sloan (Robert Pozen and Renee Fry)",
+      "date": "2026-11-03",
+      "why": "A simple delegation rule for deciding which tasks to keep, template with review, hand off for a quick draft, or automate, plus a reminder that AI gets work to about 70% and your judgment finishes it.",
+      "tags": [
+        "workflows",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-11-15",
+      "archived_date": "2026-11-29",
+      "archived_from": "this_week"
+    },
+    {
+      "title": "Why Even Your Best Employees Override AI Systems That Work",
+      "url": "https://hbr.org/2026/11/why-even-your-best-employees-override-ai-systems-that-work",
+      "source": "Harvard Business Review (Das Narayandas)",
+      "date": "2026-11",
+      "why": "Argues that people override working AI tools when they don't trust how the organization will back their decisions, so leaders need to redesign governance and accountability, not just deploy the system.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-11-16",
+      "archived_date": "2026-11-29",
+      "archived_from": "this_week"
     }
   ],
   "dropped_links": [
