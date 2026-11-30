@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-11-30",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -490,7 +490,6 @@
         "leadership"
       ],
       "subgroup": "regulatory",
-      "new": true,
       "added": "2026-11-22"
     },
     {
@@ -509,6 +508,40 @@
       "id": "healthcare-011a339a2e",
       "new": true,
       "added": "2026-11-25"
+    },
+    {
+      "title": "From innovation to implementation: perspectives from Chief Health AI Officers",
+      "url": "https://www.nature.com/articles/s44401-026-00165-1",
+      "source": "npj Health Systems (Thaidan Pham and colleagues)",
+      "date": "2026-11-24",
+      "why": "Four health-system AI chiefs describe the role as local testing and partnering with the people who own the workflow, because a model that works in one hospital can fail in another.",
+      "tags": [
+        "healthcare",
+        "healthcare-regulatory",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "regulatory",
+      "id": "healthcare-699b4964d2",
+      "new": true,
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Clinical AI agents require oversight beyond answer accuracy",
+      "url": "https://www.nature.com/articles/s41746-026-03559-5",
+      "source": "npj Digital Medicine (Vera Sorin and Eyal Klang)",
+      "date": "2026-11-28",
+      "why": "Once an agent can send a message, set a reminder, or mark a task done, a wrong reading of the chart becomes a completed step, so oversight has to cover the story it is acting on and who can stop it.",
+      "tags": [
+        "healthcare",
+        "healthcare-regulatory",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "regulatory",
+      "id": "healthcare-01e272360b",
+      "new": true,
+      "added": "2026-11-30"
     },
     {
       "title": "Generative AI in life sciences marketing",
@@ -703,8 +736,24 @@
       ],
       "subgroup": "commercial",
       "id": "healthcare-b4ca2ffe1b",
-      "new": true,
       "added": "2026-11-23"
+    },
+    {
+      "title": "Agility to compete: From promotion to participation",
+      "url": "https://www.iqvia.com/library/white-papers/agility-to-compete-from-promotion-to-participation",
+      "source": "IQVIA",
+      "date": "2026-11-18",
+      "why": "Argues that pharma commercial teams can no longer count on reaching individual clinicians, because AI tools and health-system protocols now sit between the company and the prescribing decision.",
+      "tags": [
+        "healthcare",
+        "pharma-commercial",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "commercial",
+      "id": "healthcare-e3b3eb0860",
+      "new": true,
+      "added": "2026-11-30"
     }
   ],
   "industry_groups": [
@@ -765,7 +814,6 @@
         "managers"
       ],
       "subgroup": "ind-medtech",
-      "new": true,
       "added": "2026-11-23"
     },
     {
