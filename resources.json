@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -754,6 +754,23 @@
       "id": "healthcare-e3b3eb0860",
       "new": true,
       "added": "2026-11-30"
+    },
+    {
+      "title": "Can AI Fix Prior Authorization?",
+      "url": "https://www.healthaffairs.org/do/10.1377/hp20261116.85136/full/",
+      "source": "Health Affairs (A Health Podyssey podcast; Rob Lott with Michelle Mello)",
+      "date": "2026-11-17",
+      "why": "A Stanford health-law researcher walks through how insurers and providers are using AI for coverage reviews, appeals, and utilization management, and where transparency, bias, and real human review still fall short.",
+      "tags": [
+        "healthcare",
+        "pharma-commercial",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "commercial",
+      "id": "healthcare-f021a6bb9d",
+      "new": true,
+      "added": "2026-12-01"
     }
   ],
   "industry_groups": [
@@ -909,22 +926,6 @@
       "added": "2026-11-17"
     },
     {
-      "id": "ind-7f7fb60221",
-      "title": "Managing the new wave of risks from AI agents in banking",
-      "url": "https://www.deloitte.com/us/en/insights/industry/financial-services/agentic-ai-risks-banking.html",
-      "source": "Deloitte Insights",
-      "date": "2026-03-05",
-      "why": "Practical governance ideas for AI agents: named owners, activity logs, escalation triggers, and human review for consequential decisions.",
-      "tags": [
-        "industries",
-        "ind-finance",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-finance",
-      "added": "2026-11-09"
-    },
-    {
       "id": "ind-67d36f1dc5",
       "title": "The Insurance CEO’s Blueprint for Scaling AI",
       "url": "https://www.bcg.com/publications/2026/insurance-ceos-scale-ai-enterprise",
@@ -953,8 +954,24 @@
         "leadership"
       ],
       "subgroup": "ind-finance",
-      "new": true,
       "added": "2026-11-24"
+    },
+    {
+      "id": "ind-41d944a085",
+      "title": "From AI investment to trusted end user adoption and measurable impact in banking",
+      "url": "https://www.deloitte.com/ch/en/Industries/financial-services/blogs/ai-adoption-banking.html",
+      "source": "Deloitte Switzerland",
+      "date": "2026-11-17",
+      "why": "Explains why bank AI tools often lose users after launch and lays out a two-sided framework, from business case to peer champions, for getting relationship managers and risk teams to use AI as part of daily work.",
+      "tags": [
+        "industries",
+        "ind-finance",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-finance",
+      "new": true,
+      "added": "2026-12-01"
     },
     {
       "id": "ind-2613bb63aa",
@@ -2066,6 +2083,24 @@
       "added": "2026-11-16",
       "archived_date": "2026-11-29",
       "archived_from": "this_week"
+    },
+    {
+      "id": "ind-7f7fb60221",
+      "title": "Managing the new wave of risks from AI agents in banking",
+      "url": "https://www.deloitte.com/us/en/insights/industry/financial-services/agentic-ai-risks-banking.html",
+      "source": "Deloitte Insights",
+      "date": "2026-03-05",
+      "why": "Practical governance ideas for AI agents: named owners, activity logs, escalation triggers, and human review for consequential decisions.",
+      "tags": [
+        "industries",
+        "ind-finance",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-finance",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-01",
+      "archived_from": "industries"
     }
   ],
   "dropped_links": [
