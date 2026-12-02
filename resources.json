@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-02",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -63,7 +63,6 @@
         "managers",
         "aspiring"
       ],
-      "new": true,
       "added": "2026-11-25"
     },
     {
@@ -506,7 +505,6 @@
       ],
       "subgroup": "regulatory",
       "id": "healthcare-011a339a2e",
-      "new": true,
       "added": "2026-11-25"
     },
     {
@@ -974,6 +972,23 @@
       "added": "2026-12-01"
     },
     {
+      "id": "ind-bfa0c20b19",
+      "title": "AI Is the New Search. Here’s How Retailers Win the Answer",
+      "url": "https://www.bain.com/insights/ai-is-the-new-search-heres-how-retailers-win-the-answer/",
+      "source": "Bain & Company (Aaron Cheris, Mikey Vu, Darrell Rigby, Naomi Alford, and Stephanie Koszyk)",
+      "date": "2026-11-21",
+      "why": "Explains why market share doesn't guarantee a spot in AI shopping answers and ends with a short checklist leaders can run now: a prompt audit for key items and occasions, fixing product pages, and naming an owner for how outside agents get access.",
+      "tags": [
+        "industries",
+        "ind-retail",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-retail",
+      "new": true,
+      "added": "2026-12-02"
+    },
+    {
       "id": "ind-2613bb63aa",
       "title": "Reimagining On-Shelf Availability with Agentic AI",
       "url": "https://www.bcg.com/publications/2026/agentic-ai-retail-on-shelf-availability",
@@ -987,7 +1002,6 @@
         "leadership"
       ],
       "subgroup": "ind-retail",
-      "new": true,
       "added": "2026-11-25"
     },
     {
@@ -1005,21 +1019,6 @@
       ],
       "subgroup": "ind-retail",
       "added": "2026-11-18"
-    },
-    {
-      "id": "ind-777e06135e",
-      "title": "The case for agentic AI in retail with AI-sourcing",
-      "url": "https://www.deloitte.com/us/en/industries/consumer/articles/ai-retail-digital-workers-transformation.html",
-      "source": "Deloitte",
-      "date": "2025-10-17",
-      "why": "Concrete store examples like shelf monitoring, staff scheduling, and task assignment, plus how merchandising, planning, and customer care could change.",
-      "tags": [
-        "industries",
-        "ind-retail",
-        "managers"
-      ],
-      "subgroup": "ind-retail",
-      "added": "2026-11-09"
     },
     {
       "id": "ind-1b757fe3db",
@@ -2100,6 +2099,23 @@
       "subgroup": "ind-finance",
       "added": "2026-11-09",
       "archived_date": "2026-12-01",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-777e06135e",
+      "title": "The case for agentic AI in retail with AI-sourcing",
+      "url": "https://www.deloitte.com/us/en/industries/consumer/articles/ai-retail-digital-workers-transformation.html",
+      "source": "Deloitte",
+      "date": "2025-10-17",
+      "why": "Concrete store examples like shelf monitoring, staff scheduling, and task assignment, plus how merchandising, planning, and customer care could change.",
+      "tags": [
+        "industries",
+        "ind-retail",
+        "managers"
+      ],
+      "subgroup": "ind-retail",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-02",
       "archived_from": "industries"
     }
   ],
