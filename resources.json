@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-03",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -542,6 +542,40 @@
       "added": "2026-11-30"
     },
     {
+      "title": "Generative Artificial Intelligence and Clinical Reasoning",
+      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2857047",
+      "source": "JAMA Internal Medicine (W. Michael Brode)",
+      "date": "2026-11-30",
+      "why": "Names five ways a clinician and a model can reinforce the same mistake, and pairs each with a check to use in the moment, such as writing your own assessment before you open the tool.",
+      "tags": [
+        "healthcare",
+        "healthcare-regulatory",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "regulatory",
+      "id": "healthcare-2d430dc4be",
+      "new": true,
+      "added": "2026-12-03"
+    },
+    {
+      "title": "Trust, Evidence and Readiness: Scaling AI Adoption Across the Medicines Lifecycle",
+      "url": "https://www.iqvia.com/blogs/2026/11/trust-evidence-and-readiness",
+      "source": "IQVIA (Luk Arbuckle)",
+      "date": "2026-11-30",
+      "why": "For teams moving AI from a pilot into drug development, manufacturing, or post-approval work: match the evidence and the human check to how much that decision can affect patients or product quality.",
+      "tags": [
+        "healthcare",
+        "healthcare-regulatory",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "regulatory",
+      "id": "healthcare-a236e26056",
+      "new": true,
+      "added": "2026-12-03"
+    },
+    {
       "title": "Generative AI in life sciences marketing",
       "url": "https://www.zs.com/insights/generative-ai-in-life-sciences-marketing",
       "source": "ZS",
@@ -1053,6 +1087,23 @@
       "added": "2026-11-09"
     },
     {
+      "id": "ind-f81d90d3c9",
+      "title": "Agentic supply chain: A new operating model for a volatile world",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+      "source": "McKinsey",
+      "date": "2026-12-01",
+      "why": "Keeps core operations lean, adds backup only where a single failure would stop the chain, and uses agents for early warning in planning and a daily check of orders, with people still approving the high-risk moves.",
+      "tags": [
+        "industries",
+        "ind-manufacturing",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-manufacturing",
+      "new": true,
+      "added": "2026-12-03"
+    },
+    {
       "id": "ind-448afae4bb",
       "title": "How Technology, Geopolitics, and Energy Could Redraw the Global Manufacturing Map",
       "url": "https://www.bcg.com/publications/2026/ai-automation-reshape-manufacturing",
@@ -1066,7 +1117,6 @@
         "leadership"
       ],
       "subgroup": "ind-manufacturing",
-      "new": true,
       "added": "2026-11-26"
     },
     {
@@ -1100,21 +1150,6 @@
       ],
       "subgroup": "ind-manufacturing",
       "added": "2026-11-19"
-    },
-    {
-      "id": "ind-ba6b0aad0d",
-      "title": "6 steps to succeeding with industrial AI",
-      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/6-steps-to-succeeding-industrial-ai",
-      "source": "MIT Sloan",
-      "date": "2025-09-29",
-      "why": "Keep scope small, frame problems clearly, and get timely data to the people on the floor who make real-time decisions.",
-      "tags": [
-        "industries",
-        "ind-manufacturing",
-        "managers"
-      ],
-      "subgroup": "ind-manufacturing",
-      "added": "2026-11-09"
     },
     {
       "id": "ind-c8e39bf4c5",
@@ -2116,6 +2151,23 @@
       "subgroup": "ind-retail",
       "added": "2026-11-09",
       "archived_date": "2026-12-02",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-ba6b0aad0d",
+      "title": "6 steps to succeeding with industrial AI",
+      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/6-steps-to-succeeding-industrial-ai",
+      "source": "MIT Sloan",
+      "date": "2025-09-29",
+      "why": "Keep scope small, frame problems clearly, and get timely data to the people on the floor who make real-time decisions.",
+      "tags": [
+        "industries",
+        "ind-manufacturing",
+        "managers"
+      ],
+      "subgroup": "ind-manufacturing",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-03",
       "archived_from": "industries"
     }
   ],
