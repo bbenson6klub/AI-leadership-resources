@@ -3,12 +3,27 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "Research: How Companies Are Organizing Work Around Agents",
+      "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
+      "source": "Harvard Business Review (Johnston, Holtz, Richmond, Ong, Tambe, Satcher, Chatterji)",
+      "date": "2026-12-03",
+      "why": "Draws on usage data and company examples to show that getting value from AI agents depends on giving them access to the right systems, letting people experiment, and changing how teams coordinate, not just switching a tool on.",
+      "tags": [
+        "workflows",
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "new": true,
+      "added": "2026-12-04"
+    },
     {
       "title": "For Real Performance Gains with AI, Start by Mapping Your Workflows",
       "url": "https://hbr.org/2026/11/for-real-performance-gains-with-ai-start-by-mapping-your-workflows",
@@ -49,7 +64,6 @@
         "managers",
         "aspiring"
       ],
-      "new": true,
       "added": "2026-11-27"
     },
     {
@@ -90,19 +104,6 @@
         "aspiring"
       ],
       "added": "2026-11-22"
-    },
-    {
-      "title": "What effective AI leaders already know",
-      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/what-effective-ai-leaders-already-know",
-      "source": "MIT Sloan (Katherine C. Kellogg and Rama Ramakrishnan)",
-      "date": "2026-11-16",
-      "why": "Two MIT Sloan professors say leaders need a working mental model of how agents operate, should reward domain experts for checking outputs, and will have to manage several agents at once.",
-      "tags": [
-        "leadership",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-11-18"
     }
   ],
   "workflows": [
@@ -1165,7 +1166,6 @@
         "smb"
       ],
       "subgroup": "ind-proservices",
-      "new": true,
       "added": "2026-11-27"
     },
     {
@@ -2169,6 +2169,21 @@
       "added": "2026-11-09",
       "archived_date": "2026-12-03",
       "archived_from": "industries"
+    },
+    {
+      "title": "What effective AI leaders already know",
+      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/what-effective-ai-leaders-already-know",
+      "source": "MIT Sloan (Katherine C. Kellogg and Rama Ramakrishnan)",
+      "date": "2026-11-16",
+      "why": "Two MIT Sloan professors say leaders need a working mental model of how agents operate, should reward domain experts for checking outputs, and will have to manage several agents at once.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-11-18",
+      "archived_date": "2026-12-04",
+      "archived_from": "this_week"
     }
   ],
   "dropped_links": [
