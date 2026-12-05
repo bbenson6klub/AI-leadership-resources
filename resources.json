@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -804,6 +804,23 @@
       "id": "healthcare-f021a6bb9d",
       "new": true,
       "added": "2026-12-01"
+    },
+    {
+      "title": "TechIQ 2026: AI in pharma’s decision room",
+      "url": "https://www.iqvia.com/blogs/2026/12/techiq-2026-ai-in-pharmas-decision-room",
+      "source": "IQVIA (Stefan Lutzmayer)",
+      "date": "2026-12-02",
+      "why": "Looks at where AI is starting to inform big pharma commercial and development calls, such as testing a study design or revisiting a launch plan as evidence shifts, and why leaders need clear decision rules and data they trust first.",
+      "tags": [
+        "healthcare",
+        "pharma-commercial",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "commercial",
+      "id": "healthcare-7a3d970ce3",
+      "new": true,
+      "added": "2026-12-05"
     }
   ],
   "industry_groups": [
@@ -1235,6 +1252,22 @@
       "added": "2026-11-13"
     },
     {
+      "id": "ind-04eb36f62b",
+      "title": "Redesigning California’s education systems for an AI world: 4 moves to prepare young people for an uncertain future",
+      "url": "https://www.brookings.edu/articles/redesigning-californias-education-systems-for-an-ai-world-4-moves-to-prepare-young-people-for-an-uncertain-future/",
+      "source": "Brookings (Rebecca Winthrop, Michael Fullan, and colleagues)",
+      "date": "2026-11-30",
+      "why": "A practical playbook for state and district leaders: fold AI into existing middle and high school redesign instead of a separate AI program, rethink readiness measures, and build multiyear support for educators.",
+      "tags": [
+        "industries",
+        "ind-education",
+        "managers"
+      ],
+      "subgroup": "ind-education",
+      "new": true,
+      "added": "2026-12-05"
+    },
+    {
       "id": "ind-ee0f392224",
       "title": "Putting AI Into Practice: Lessons from Educator-Led Pilots in California",
       "url": "https://crpe.org/putting-ai-into-practice-lessons-from-educator-led-pilots-in-california/",
@@ -1247,7 +1280,6 @@
         "managers"
       ],
       "subgroup": "ind-education",
-      "new": true,
       "added": "2026-11-28"
     },
     {
@@ -1281,22 +1313,6 @@
       ],
       "subgroup": "ind-education",
       "added": "2026-11-21"
-    },
-    {
-      "id": "ind-7040cc56d9",
-      "title": "AI Use in Schools Is Quickly Increasing but Guidance Lags Behind",
-      "url": "https://www.rand.org/pubs/research_reports/RRA4180-1.html",
-      "source": "RAND",
-      "date": "2025-09-30",
-      "why": "National surveys of teachers, school and district leaders, students, and parents. Shows how fast AI use is growing and where policy and training lag.",
-      "tags": [
-        "industries",
-        "ind-education",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-education",
-      "added": "2026-11-09"
     },
     {
       "id": "ind-dc9b717fb3",
@@ -2184,6 +2200,24 @@
       "added": "2026-11-18",
       "archived_date": "2026-12-04",
       "archived_from": "this_week"
+    },
+    {
+      "id": "ind-7040cc56d9",
+      "title": "AI Use in Schools Is Quickly Increasing but Guidance Lags Behind",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4180-1.html",
+      "source": "RAND",
+      "date": "2025-09-30",
+      "why": "National surveys of teachers, school and district leaders, students, and parents. Shows how fast AI use is growing and where policy and training lag.",
+      "tags": [
+        "industries",
+        "ind-education",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-education",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-05",
+      "archived_from": "industries"
     }
   ],
   "dropped_links": [
