@@ -3,12 +3,26 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-06",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "AI Makes Individuals Faster but Teams Slower",
+      "url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
+      "source": "Harvard Business Review (Ron Friedman)",
+      "date": "2026-12-02",
+      "why": "Shows how AI output can pile review and messaging work onto teammates, and what managers can do so individual speed doesn't slow the whole team.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "new": true,
+      "added": "2026-12-06"
+    },
     {
       "title": "Research: How Companies Are Organizing Work Around Agents",
       "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
@@ -36,7 +50,6 @@
         "aspiring",
         "smb"
       ],
-      "new": true,
       "added": "2026-11-29"
     },
     {
@@ -50,7 +63,6 @@
         "managers",
         "aspiring"
       ],
-      "new": true,
       "added": "2026-11-29"
     },
     {
@@ -89,19 +101,6 @@
         "leadership",
         "managers",
         "workflows"
-      ],
-      "added": "2026-11-22"
-    },
-    {
-      "title": "How AI Erodes People’s Sense of Value at Work",
-      "url": "https://hbr.org/2026/11/how-ai-erodes-peoples-sense-of-value-at-work",
-      "source": "Harvard Business Review (Zach Mercurio)",
-      "date": "2026-11-12",
-      "why": "A manager says colleagues stopped asking him questions and asked a chatbot instead, and the piece offers a few checks so faster AI use does not erase the moments that make people feel needed.",
-      "tags": [
-        "leadership",
-        "managers",
-        "aspiring"
       ],
       "added": "2026-11-22"
     }
@@ -1331,6 +1330,22 @@
       "added": "2026-11-14"
     },
     {
+      "id": "ind-6b2ccf4390",
+      "title": "The 2027 Revenue Agenda: Moving the AI Focus from Productivity to Proof of Value",
+      "url": "https://www.bcg.com/publications/2026/cros-turning-ai-into-sales-growth",
+      "source": "BCG",
+      "date": "2026-10-19",
+      "why": "A survey of 398 sales and revenue leaders finds wide AI use but few win-rate gains, and argues for pointing AI at early, buyer-specific proof of value.",
+      "tags": [
+        "industries",
+        "ind-sales",
+        "managers"
+      ],
+      "subgroup": "ind-sales",
+      "new": true,
+      "added": "2026-12-06"
+    },
+    {
       "id": "ind-4dd4119499",
       "title": "AI Is Transforming Productivity, but Sales Remains a New Frontier",
       "url": "https://www.bain.com/insights/ai-transforming-productivity-sales-remains-new-frontier-technology-report-2025/",
@@ -1342,22 +1357,6 @@
         "ind-sales",
         "managers",
         "leadership"
-      ],
-      "subgroup": "ind-sales",
-      "added": "2026-11-09"
-    },
-    {
-      "id": "ind-b1af92334b",
-      "title": "Five ways B2B sales leaders can win with tech and AI",
-      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-ways-b2b-sales-leaders-can-win-with-tech-and-ai",
-      "source": "McKinsey",
-      "date": "2025-02-13",
-      "why": "Covers AI-drafted account plans, lead prioritization, RFP drafts, and call analysis that points coaching at each rep's skill gaps.",
-      "tags": [
-        "industries",
-        "ind-sales",
-        "managers",
-        "workflows"
       ],
       "subgroup": "ind-sales",
       "added": "2026-11-09"
@@ -2217,6 +2216,39 @@
       "subgroup": "ind-education",
       "added": "2026-11-09",
       "archived_date": "2026-12-05",
+      "archived_from": "industries"
+    },
+    {
+      "title": "How AI Erodes People’s Sense of Value at Work",
+      "url": "https://hbr.org/2026/11/how-ai-erodes-peoples-sense-of-value-at-work",
+      "source": "Harvard Business Review (Zach Mercurio)",
+      "date": "2026-11-12",
+      "why": "A manager says colleagues stopped asking him questions and asked a chatbot instead, and the piece offers a few checks so faster AI use does not erase the moments that make people feel needed.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-11-22",
+      "archived_date": "2026-12-06",
+      "archived_from": "this_week"
+    },
+    {
+      "id": "ind-b1af92334b",
+      "title": "Five ways B2B sales leaders can win with tech and AI",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-ways-b2b-sales-leaders-can-win-with-tech-and-ai",
+      "source": "McKinsey",
+      "date": "2025-02-13",
+      "why": "Covers AI-drafted account plans, lead prioritization, RFP drafts, and call analysis that points coaching at each rep's skill gaps.",
+      "tags": [
+        "industries",
+        "ind-sales",
+        "managers",
+        "workflows"
+      ],
+      "subgroup": "ind-sales",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-06",
       "archived_from": "industries"
     }
   ],
