@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -90,19 +90,6 @@
         "aspiring"
       ],
       "added": "2026-11-25"
-    },
-    {
-      "title": "The Case for “Small AI”",
-      "url": "https://hbr.org/2026/11/the-case-for-small-ai",
-      "source": "Harvard Business Review (Bhaskar Chakravorti)",
-      "date": "2026-11-20",
-      "why": "Argues that leaders should buy the smallest system that can finish a defined task at the needed quality, speed, risk, and cost, instead of defaulting to the largest model.",
-      "tags": [
-        "leadership",
-        "managers",
-        "workflows"
-      ],
-      "added": "2026-11-22"
     }
   ],
   "workflows": [
@@ -521,7 +508,6 @@
       ],
       "subgroup": "regulatory",
       "id": "healthcare-699b4964d2",
-      "new": true,
       "added": "2026-11-30"
     },
     {
@@ -538,7 +524,6 @@
       ],
       "subgroup": "regulatory",
       "id": "healthcare-01e272360b",
-      "new": true,
       "added": "2026-11-30"
     },
     {
@@ -784,7 +769,6 @@
       ],
       "subgroup": "commercial",
       "id": "healthcare-e3b3eb0860",
-      "new": true,
       "added": "2026-11-30"
     },
     {
@@ -868,6 +852,22 @@
   ],
   "industries": [
     {
+      "id": "ind-7928cec166",
+      "title": "A Clinical Super Intelligence Roadmap: Better Answers, Faster Care, and Lower Costs",
+      "url": "https://www.cms.gov/initiatives/health-technology-ecosystem/overview/clinical-si-roadmap",
+      "source": "CMS",
+      "date": "2026-11-13",
+      "why": "CMS's short federal roadmap for clinical AI says payment should reward tools that improve outcomes and lower costs, with staged rollout and real-world monitoring—useful context for anyone selling or seeking payment for AI-enabled devices.",
+      "tags": [
+        "industries",
+        "ind-medtech",
+        "managers"
+      ],
+      "subgroup": "ind-medtech",
+      "new": true,
+      "added": "2026-12-07"
+    },
+    {
       "id": "ind-8d558cd7e4",
       "title": "CMS Finalizes Interim Payment Policy for Software as a Medical Service in Hospital Outpatient, Physician Fee Schedule Rules",
       "url": "https://www.reedsmith.com/our-insights/blogs/health-industry-washington-watch/102o8ks/cms-finalizes-interim-payment-policy-for-software-as-a-medical-service-in-hospita/",
@@ -896,22 +896,6 @@
       ],
       "subgroup": "ind-medtech",
       "added": "2026-11-16"
-    },
-    {
-      "id": "ind-0c48c7b8e1",
-      "title": "Scaling gen AI in the medtech industry",
-      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/scaling-gen-ai-in-the-medtech-industry",
-      "source": "McKinsey",
-      "date": "2025-05-29",
-      "why": "Survey-backed look at where medtech teams are getting value from gen AI, including CRM-based sales tools, coaching aids for sales managers, and faster content and legal review.",
-      "tags": [
-        "industries",
-        "ind-medtech",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-medtech",
-      "added": "2026-11-09"
     },
     {
       "id": "ind-d4381481da",
@@ -2250,6 +2234,39 @@
       "added": "2026-11-09",
       "archived_date": "2026-12-06",
       "archived_from": "industries"
+    },
+    {
+      "id": "ind-0c48c7b8e1",
+      "title": "Scaling gen AI in the medtech industry",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/scaling-gen-ai-in-the-medtech-industry",
+      "source": "McKinsey",
+      "date": "2025-05-29",
+      "why": "Survey-backed look at where medtech teams are getting value from gen AI, including CRM-based sales tools, coaching aids for sales managers, and faster content and legal review.",
+      "tags": [
+        "industries",
+        "ind-medtech",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-medtech",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-07",
+      "archived_from": "industries"
+    },
+    {
+      "title": "The Case for “Small AI”",
+      "url": "https://hbr.org/2026/11/the-case-for-small-ai",
+      "source": "Harvard Business Review (Bhaskar Chakravorti)",
+      "date": "2026-11-20",
+      "why": "Argues that leaders should buy the smallest system that can finish a defined task at the needed quality, speed, risk, and cost, instead of defaulting to the largest model.",
+      "tags": [
+        "leadership",
+        "managers",
+        "workflows"
+      ],
+      "added": "2026-11-22",
+      "archived_date": "2026-12-07",
+      "archived_from": "this_week"
     }
   ],
   "dropped_links": [
