@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -785,7 +785,6 @@
       ],
       "subgroup": "commercial",
       "id": "healthcare-f021a6bb9d",
-      "new": true,
       "added": "2026-12-01"
     },
     {
@@ -959,21 +958,6 @@
       "added": "2026-11-17"
     },
     {
-      "id": "ind-67d36f1dc5",
-      "title": "The Insurance CEO’s Blueprint for Scaling AI",
-      "url": "https://www.bcg.com/publications/2026/insurance-ceos-scale-ai-enterprise",
-      "source": "BCG",
-      "date": "2026-11-05",
-      "why": "Lays out six places insurers can build AI once and reuse it, from claims and underwriting to giving sales agents more time with customers, plus a short leadership checklist.",
-      "tags": [
-        "industries",
-        "ind-finance",
-        "managers"
-      ],
-      "subgroup": "ind-finance",
-      "added": "2026-11-10"
-    },
-    {
       "id": "ind-df5f3812c7",
       "title": "Beyond AI pilots: Three takeaways from McKinsey's European Claims Forum",
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/insurance-blog/beyond-ai-pilots-three-takeaways-from-mckinseys-european-claims-forum",
@@ -1003,7 +987,6 @@
         "leadership"
       ],
       "subgroup": "ind-finance",
-      "new": true,
       "added": "2026-12-01"
     },
     {
@@ -1409,6 +1392,23 @@
       ],
       "subgroup": "ind-sales",
       "added": "2026-11-15"
+    },
+    {
+      "id": "ind-fdd8975c9d",
+      "title": "How AI Is Changing Retail Banking Customer Behavior",
+      "url": "https://www.bcg.com/publications/2026/ai-retail-banking-customer-behavior",
+      "source": "BCG (Global Retail Banking Report 2026)",
+      "date": "2026-12-03",
+      "why": "Shows how customers now use generative AI to compare banks and move money, and what that means for retention, advice, and the mix of AI and human support a bank offers.",
+      "tags": [
+        "industries",
+        "ind-finance",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-finance",
+      "new": true,
+      "added": "2026-12-08"
     }
   ],
   "videos": [
@@ -2267,6 +2267,23 @@
       "added": "2026-11-22",
       "archived_date": "2026-12-07",
       "archived_from": "this_week"
+    },
+    {
+      "id": "ind-67d36f1dc5",
+      "title": "The Insurance CEO’s Blueprint for Scaling AI",
+      "url": "https://www.bcg.com/publications/2026/insurance-ceos-scale-ai-enterprise",
+      "source": "BCG",
+      "date": "2026-11-05",
+      "why": "Lays out six places insurers can build AI once and reuse it, from claims and underwriting to giving sales agents more time with customers, plus a short leadership checklist.",
+      "tags": [
+        "industries",
+        "ind-finance",
+        "managers"
+      ],
+      "subgroup": "ind-finance",
+      "added": "2026-11-10",
+      "archived_date": "2026-12-08",
+      "archived_from": "industries"
     }
   ],
   "dropped_links": [
