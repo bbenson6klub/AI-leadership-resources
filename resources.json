@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-09",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -990,6 +990,22 @@
       "added": "2026-12-01"
     },
     {
+      "id": "ind-0c58d03e32",
+      "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "source": "Salesforce",
+      "date": "2026-12-03",
+      "why": "Early read on Cyber Week 2026 and how shoppers used AI agents; the figures come from the vendor's own data, so treat them as a prompt to check your own numbers.",
+      "tags": [
+        "industries",
+        "ind-retail",
+        "managers"
+      ],
+      "subgroup": "ind-retail",
+      "new": true,
+      "added": "2026-12-09"
+    },
+    {
       "id": "ind-bfa0c20b19",
       "title": "AI Is the New Search. Here’s How Retailers Win the Answer",
       "url": "https://www.bain.com/insights/ai-is-the-new-search-heres-how-retailers-win-the-answer/",
@@ -1003,7 +1019,6 @@
         "leadership"
       ],
       "subgroup": "ind-retail",
-      "new": true,
       "added": "2026-12-02"
     },
     {
@@ -1045,22 +1060,6 @@
       "source": "Deloitte",
       "date": "2026-06-18",
       "why": "A survey of 200 consumer-sector executives that found high conviction but uneven execution. Quick benchmark for where your team stands.",
-      "tags": [
-        "industries",
-        "ind-retail",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-retail",
-      "added": "2026-11-09"
-    },
-    {
-      "id": "ind-33a1329f9b",
-      "title": "2026 Global Retail Industry Outlook",
-      "url": "https://www.deloitte.com/global/en/industries/consumer/perspectives/global-retail-industry-outlook.html",
-      "source": "Deloitte Global",
-      "date": "2026-01-08",
-      "why": "The big-picture outlook for retail leaders, including how AI is moving from pilots into pricing, personalization, and planning.",
       "tags": [
         "industries",
         "ind-retail",
@@ -2283,6 +2282,24 @@
       "subgroup": "ind-finance",
       "added": "2026-11-10",
       "archived_date": "2026-12-08",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-33a1329f9b",
+      "title": "2026 Global Retail Industry Outlook",
+      "url": "https://www.deloitte.com/global/en/industries/consumer/perspectives/global-retail-industry-outlook.html",
+      "source": "Deloitte Global",
+      "date": "2026-01-08",
+      "why": "The big-picture outlook for retail leaders, including how AI is moving from pilots into pricing, personalization, and planning.",
+      "tags": [
+        "industries",
+        "ind-retail",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-retail",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-09",
       "archived_from": "industries"
     }
   ],
