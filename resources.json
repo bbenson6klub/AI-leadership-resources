@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-09",
+    "last_updated": "2026-12-10",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -803,6 +803,21 @@
       "id": "healthcare-7a3d970ce3",
       "new": true,
       "added": "2026-12-05"
+    },
+    {
+      "title": "Get to greenlight with AI: Life sciences",
+      "url": "https://www.deloittedigital.com/us/en/insights/perspective/ai-greenlight-life-sciences.html",
+      "source": "Deloitte Digital",
+      "date": "2026-12-04",
+      "why": "Short rundown of where life sciences commercial teams are starting with AI (field meeting prep, content and MLR review, search visibility) and which uses wait until more oversight is in place.",
+      "tags": [
+        "healthcare",
+        "pharma-commercial",
+        "managers"
+      ],
+      "subgroup": "commercial",
+      "new": true,
+      "added": "2026-12-10"
     }
   ],
   "industry_groups": [
