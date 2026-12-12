@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-12",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -35,7 +35,6 @@
         "managers",
         "aspiring"
       ],
-      "new": true,
       "added": "2026-12-04"
     },
     {
@@ -540,7 +539,6 @@
       ],
       "subgroup": "regulatory",
       "id": "healthcare-2d430dc4be",
-      "new": true,
       "added": "2026-12-03"
     },
     {
@@ -557,7 +555,6 @@
       ],
       "subgroup": "regulatory",
       "id": "healthcare-a236e26056",
-      "new": true,
       "added": "2026-12-03"
     },
     {
@@ -801,7 +798,6 @@
       ],
       "subgroup": "commercial",
       "id": "healthcare-7a3d970ce3",
-      "new": true,
       "added": "2026-12-05"
     },
     {
@@ -818,6 +814,21 @@
       "subgroup": "commercial",
       "new": true,
       "added": "2026-12-10"
+    },
+    {
+      "title": "Rethinking commercial planning in the agentic AI era: Connecting data, decisions and workflows",
+      "url": "https://www.iqvia.com/blogs/2026/12/rethinking-commercial-planning-in-the-agentic-ai-era",
+      "source": "IQVIA",
+      "date": "2026-12-09",
+      "why": "Describes how AI agents can carry segmentation and call planning from data to draft plan while people keep oversight; it is a vendor view, so treat the results as claims to test.",
+      "tags": [
+        "healthcare",
+        "pharma-commercial",
+        "managers"
+      ],
+      "subgroup": "commercial",
+      "new": true,
+      "added": "2026-12-12"
     }
   ],
   "industry_groups": [
@@ -1098,7 +1109,6 @@
         "leadership"
       ],
       "subgroup": "ind-manufacturing",
-      "new": true,
       "added": "2026-12-03"
     },
     {
@@ -1244,7 +1254,6 @@
         "managers"
       ],
       "subgroup": "ind-education",
-      "new": true,
       "added": "2026-12-05"
     },
     {
@@ -1293,22 +1302,6 @@
       ],
       "subgroup": "ind-education",
       "added": "2026-11-21"
-    },
-    {
-      "id": "ind-dc9b717fb3",
-      "title": "The New Nonprofit Visibility Gap",
-      "url": "https://ssir.org/articles/entry/nonprofits-ai-search-visibility-gap",
-      "source": "Stanford Social Innovation Review",
-      "date": "2026-10-29",
-      "why": "Explains how AI chat answers are narrowing how donors discover nonprofits, and what smaller organizations can do to keep clear, consistent public information so they still show up.",
-      "tags": [
-        "industries",
-        "ind-education",
-        "managers",
-        "smb"
-      ],
-      "subgroup": "ind-education",
-      "added": "2026-11-14"
     },
     {
       "id": "ind-6b2ccf4390",
@@ -1423,6 +1416,23 @@
       "subgroup": "ind-finance",
       "new": true,
       "added": "2026-12-08"
+    },
+    {
+      "id": "ind-a6c65c6886",
+      "title": "Guidance on AI in Schools, Version 2",
+      "url": "https://www.gov.ie/en/department-of-education/press-releases/minister-naughton-publishes-updated-guidance-on-ai-in-schools/",
+      "source": "Ireland Department of Education and Youth",
+      "date": "2026-12-10",
+      "why": "An updated national guide for school leaders with practical use cases for teaching and school management, examples of prohibited and high-risk uses, and a do's and don'ts matrix.",
+      "tags": [
+        "industries",
+        "ind-education",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-education",
+      "new": true,
+      "added": "2026-12-12"
     }
   ],
   "videos": [
@@ -2315,6 +2325,24 @@
       "subgroup": "ind-retail",
       "added": "2026-11-09",
       "archived_date": "2026-12-09",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-dc9b717fb3",
+      "title": "The New Nonprofit Visibility Gap",
+      "url": "https://ssir.org/articles/entry/nonprofits-ai-search-visibility-gap",
+      "source": "Stanford Social Innovation Review",
+      "date": "2026-10-29",
+      "why": "Explains how AI chat answers are narrowing how donors discover nonprofits, and what smaller organizations can do to keep clear, consistent public information so they still show up.",
+      "tags": [
+        "industries",
+        "ind-education",
+        "managers",
+        "smb"
+      ],
+      "subgroup": "ind-education",
+      "added": "2026-11-14",
+      "archived_date": "2026-12-12",
       "archived_from": "industries"
     }
   ],
