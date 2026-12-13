@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -20,7 +20,6 @@
         "managers",
         "aspiring"
       ],
-      "new": true,
       "added": "2026-12-06"
     },
     {
@@ -1316,7 +1315,6 @@
         "managers"
       ],
       "subgroup": "ind-sales",
-      "new": true,
       "added": "2026-12-06"
     },
     {
@@ -1347,23 +1345,6 @@
         "ind-sales",
         "managers",
         "leadership"
-      ],
-      "subgroup": "ind-sales",
-      "added": "2026-11-09"
-    },
-    {
-      "id": "ind-3795ac1ad7",
-      "title": "Why Some Sales Teams Are Actually Growing Alongside AI",
-      "url": "https://hbr.org/2025/09/why-some-sales-teams-are-actually-growing-alongside-ai",
-      "source": "Harvard Business Review",
-      "date": "2025-09-02",
-      "why": "For complex, high-stakes purchases, buyers still want a person who helps them sort through uncertainty. Explains how sales roles are shifting.",
-      "tags": [
-        "industries",
-        "ind-sales",
-        "managers",
-        "leadership",
-        "aspiring"
       ],
       "subgroup": "ind-sales",
       "added": "2026-11-09"
@@ -1433,6 +1414,22 @@
       "subgroup": "ind-education",
       "new": true,
       "added": "2026-12-12"
+    },
+    {
+      "id": "ind-b15d3577f4",
+      "title": "Is Your Sales Team Built for the AI Era?",
+      "url": "https://hbr.org/2026/12/is-your-sales-team-built-for-the-ai-era",
+      "source": "Harvard Business Review",
+      "date": "2026-12-09",
+      "why": "As AI agents take over prospecting, outreach, and admin, sellers spend more time diagnosing needs and shaping complex deals, so leaders should plan talent and coaching for that shift.",
+      "tags": [
+        "industries",
+        "ind-sales",
+        "managers"
+      ],
+      "subgroup": "ind-sales",
+      "new": true,
+      "added": "2026-12-13"
     }
   ],
   "videos": [
@@ -2343,6 +2340,25 @@
       "subgroup": "ind-education",
       "added": "2026-11-14",
       "archived_date": "2026-12-12",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-3795ac1ad7",
+      "title": "Why Some Sales Teams Are Actually Growing Alongside AI",
+      "url": "https://hbr.org/2025/09/why-some-sales-teams-are-actually-growing-alongside-ai",
+      "source": "Harvard Business Review",
+      "date": "2025-09-02",
+      "why": "For complex, high-stakes purchases, buyers still want a person who helps them sort through uncertainty. Explains how sales roles are shifting.",
+      "tags": [
+        "industries",
+        "ind-sales",
+        "managers",
+        "leadership",
+        "aspiring"
+      ],
+      "subgroup": "ind-sales",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-13",
       "archived_from": "industries"
     }
   ],
