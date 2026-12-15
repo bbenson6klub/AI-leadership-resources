@@ -3,12 +3,27 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-15",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "Fit for the race: The anatomy of an AI-native organization",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+      "source": "McKinsey (Krivkovich, Weddle, Mahadevan, Roberts, Welchman, Bäckström Twallin)",
+      "date": "2026-12-07",
+      "why": "Compares how companies built around AI are staffed, with fewer managers running wider teams and more senior specialists, and suggests leaders study the work activity by activity and protect entry-level learning before cutting layers or support roles.",
+      "tags": [
+        "leadership",
+        "workflows",
+        "managers",
+        "aspiring"
+      ],
+      "new": true,
+      "added": "2026-12-15"
+    },
     {
       "title": "AI Makes Individuals Faster but Teams Slower",
       "url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
@@ -75,19 +90,6 @@
         "aspiring"
       ],
       "added": "2026-11-27"
-    },
-    {
-      "title": "What Happens When AI Makes Work Too Easy?",
-      "url": "https://executive.mit.edu/blog/what-happens-when-ai-makes-work-too-easy.html",
-      "source": "MIT Sloan Executive Education (Peter Hirst)",
-      "date": "2026-11-24",
-      "why": "On the risk that an AI draft skips the hard practice people need to build judgment, so leaders should not reward how often a tool is used and should leave some difficult work with junior staff.",
-      "tags": [
-        "leadership",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-11-25"
     }
   ],
   "workflows": [
@@ -888,7 +890,6 @@
         "managers"
       ],
       "subgroup": "ind-medtech",
-      "new": true,
       "added": "2026-12-07"
     },
     {
@@ -962,22 +963,6 @@
         "industries",
         "ind-finance",
         "managers"
-      ],
-      "subgroup": "ind-finance",
-      "added": "2026-11-17"
-    },
-    {
-      "id": "ind-5d0804080b",
-      "title": "Super Intelligence: Supervisory Framework",
-      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html",
-      "source": "OCC",
-      "date": "2026-11-04",
-      "why": "Shows how bank examiners will review generative and agentic AI—what the OCC calls super intelligence—by the consequences of a failure, how independently the system acts, and whether a person still checks the decision.",
-      "tags": [
-        "industries",
-        "ind-finance",
-        "managers",
-        "leadership"
       ],
       "subgroup": "ind-finance",
       "added": "2026-11-17"
@@ -1395,8 +1380,24 @@
         "leadership"
       ],
       "subgroup": "ind-finance",
-      "new": true,
       "added": "2026-12-08"
+    },
+    {
+      "id": "ind-003563af1f",
+      "title": "Artificial Intelligence: Continuing and Emerging Trends (2027 FINRA Annual Regulatory Oversight Report)",
+      "url": "https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai",
+      "source": "FINRA",
+      "date": "2026-12-07",
+      "why": "Lays out what broker-dealer examiners will look for when firms use AI agents, from limiting which systems an agent can reach and requiring human sign-off on key actions to keeping activity logs and a clear way to shut an agent down.",
+      "tags": [
+        "industries",
+        "ind-finance",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-finance",
+      "new": true,
+      "added": "2026-12-15"
     },
     {
       "id": "ind-a6c65c6886",
@@ -2360,6 +2361,39 @@
       "added": "2026-11-09",
       "archived_date": "2026-12-13",
       "archived_from": "industries"
+    },
+    {
+      "id": "ind-5d0804080b",
+      "title": "Super Intelligence: Supervisory Framework",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html",
+      "source": "OCC",
+      "date": "2026-11-04",
+      "why": "Shows how bank examiners will review generative and agentic AI—what the OCC calls super intelligence—by the consequences of a failure, how independently the system acts, and whether a person still checks the decision.",
+      "tags": [
+        "industries",
+        "ind-finance",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-finance",
+      "added": "2026-11-17",
+      "archived_date": "2026-12-15",
+      "archived_from": "industries"
+    },
+    {
+      "title": "What Happens When AI Makes Work Too Easy?",
+      "url": "https://executive.mit.edu/blog/what-happens-when-ai-makes-work-too-easy.html",
+      "source": "MIT Sloan Executive Education (Peter Hirst)",
+      "date": "2026-11-24",
+      "why": "On the risk that an AI draft skips the hard practice people need to build judgment, so leaders should not reward how often a tool is used and should leave some difficult work with junior staff.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-11-25",
+      "archived_date": "2026-12-15",
+      "archived_from": "this_week"
     }
   ],
   "dropped_links": [
