@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -1012,7 +1012,6 @@
         "managers"
       ],
       "subgroup": "ind-retail",
-      "new": true,
       "added": "2026-12-09"
     },
     {
@@ -1144,6 +1143,23 @@
       "added": "2026-11-19"
     },
     {
+      "id": "ind-7b5ef82ecc",
+      "title": "Spotlight: Small Business Radar for 2027",
+      "url": "https://www.uschamber.com/small-business/small-business-index-q4-2026/spotlight-small-business-radar-for-2027",
+      "source": "U.S. Chamber of Commerce",
+      "date": "2026-12-15",
+      "why": "A U.S. Chamber small business survey spotlight on 2027 priorities: growing revenue leads at 45%, nearly one in five owners name adopting AI tools as a priority, and businesses already using AI report more optimism.",
+      "tags": [
+        "industries",
+        "ind-proservices",
+        "managers",
+        "smb"
+      ],
+      "subgroup": "ind-proservices",
+      "new": true,
+      "added": "2026-12-16"
+    },
+    {
       "id": "ind-c8e39bf4c5",
       "title": "Wolters Kluwer’s Future Ready Accountant report: Redesigning work around AI is the next competitive advantage",
       "url": "https://www.wolterskluwer.com/en/news/future-ready-accountant-redesigning-work-around-ai",
@@ -1191,23 +1207,6 @@
       ],
       "subgroup": "ind-proservices",
       "added": "2026-11-20"
-    },
-    {
-      "id": "ind-2730a0b636",
-      "title": "Real-life ways small firms use AI",
-      "url": "https://www.journalofaccountancy.com/issues/2026/aug/real-life-ways-small-firms-use-ai/",
-      "source": "Journal of Accountancy",
-      "date": "2026-08-01",
-      "why": "Four accounting practices with fewer than 10 people show how they use AI for research, prospect intake, invoice approvals, and client-satisfaction checks, with a human reviewing the work.",
-      "tags": [
-        "industries",
-        "ind-proservices",
-        "managers",
-        "smb",
-        "workflows"
-      ],
-      "subgroup": "ind-proservices",
-      "added": "2026-11-09"
     },
     {
       "id": "ind-617ad58fe1",
@@ -2394,6 +2393,25 @@
       "added": "2026-11-25",
       "archived_date": "2026-12-15",
       "archived_from": "this_week"
+    },
+    {
+      "id": "ind-2730a0b636",
+      "title": "Real-life ways small firms use AI",
+      "url": "https://www.journalofaccountancy.com/issues/2026/aug/real-life-ways-small-firms-use-ai/",
+      "source": "Journal of Accountancy",
+      "date": "2026-08-01",
+      "why": "Four accounting practices with fewer than 10 people show how they use AI for research, prospect intake, invoice approvals, and client-satisfaction checks, with a human reviewing the work.",
+      "tags": [
+        "industries",
+        "ind-proservices",
+        "managers",
+        "smb",
+        "workflows"
+      ],
+      "subgroup": "ind-proservices",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-16",
+      "archived_from": "industries"
     }
   ],
   "dropped_links": [
