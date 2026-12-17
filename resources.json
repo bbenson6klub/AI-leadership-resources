@@ -3,12 +3,27 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "Rethinking Work Holistically Is the Key to Unlocking Results from AI",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "source": "Bain & Company (Rebecca Russell, John Hazan, Natalia Lejarraga)",
+      "date": "2026-12-16",
+      "why": "A survey of 610 executives found that companies changing roles, hiring, training, and rewards together with their workflows report better AI results than those changing only the tools, and it suggests paying close attention to early-career staff, whose work is changing most.",
+      "tags": [
+        "leadership",
+        "workflows",
+        "managers",
+        "aspiring"
+      ],
+      "new": true,
+      "added": "2026-12-17"
+    },
     {
       "title": "Fit for the race: The anatomy of an AI-native organization",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
@@ -77,19 +92,6 @@
         "aspiring"
       ],
       "added": "2026-11-29"
-    },
-    {
-      "title": "Four Habits of Tech-Savvy Leaders",
-      "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
-      "source": "MIT Sloan Management Review (Melissa Swift)",
-      "date": "2026-11-24",
-      "why": "Four habits for keeping up with AI without chasing every trend: learn from more than one kind of source, talk with people who use the tools, try them in low-stakes ways, and keep a balanced view of what they can and cannot do.",
-      "tags": [
-        "leadership",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-11-27"
     }
   ],
   "workflows": [
@@ -394,11 +396,11 @@
       "subgroup": "regulatory"
     },
     {
-      "title": "Artificial Intelligence-Enabled Medical Devices",
-      "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
+      "title": "Super Intelligence-Enabled Medical Devices",
+      "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/super-intelligence-enabled-medical-devices",
       "source": "U.S. Food and Drug Administration",
       "date": "ongoing",
-      "why": "Device-side FDA landing page for AI-enabled medical devices—helps healthcare leaders separate SaMD regulatory paths from drug-development AI uses.",
+      "why": "FDA's device-side landing page (renamed from AI-enabled medical devices) that helps healthcare leaders separate device regulatory paths from drug-development AI uses.",
       "tags": [
         "healthcare",
         "managers",
@@ -813,7 +815,6 @@
         "managers"
       ],
       "subgroup": "commercial",
-      "new": true,
       "added": "2026-12-10"
     },
     {
@@ -1079,6 +1080,23 @@
       "added": "2026-11-09"
     },
     {
+      "id": "ind-ae092fea5e",
+      "title": "Welcome to the Era of AI Agents",
+      "url": "https://manufacturingleadershipcouncil.com/welcome-to-the-era-of-ai-agents/",
+      "source": "Manufacturing Leadership Council (Adam Gentile, Kalypso)",
+      "date": "2026-12-14",
+      "why": "A step-by-step plan for bringing AI agents into plant work such as maintenance scheduling and quality deviations: start with clean, connected data and access rules, keep a person approving decisions at first, and give an agent more authority only after it proves reliable.",
+      "tags": [
+        "industries",
+        "ind-manufacturing",
+        "managers",
+        "workflows"
+      ],
+      "subgroup": "ind-manufacturing",
+      "new": true,
+      "added": "2026-12-17"
+    },
+    {
       "id": "ind-f81d90d3c9",
       "title": "Agentic supply chain: A new operating model for a volatile world",
       "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
@@ -1332,22 +1350,6 @@
       ],
       "subgroup": "ind-sales",
       "added": "2026-11-09"
-    },
-    {
-      "id": "ind-1fb63aa3d6",
-      "title": "The AI-disrupted supply chain organization",
-      "url": "https://www.deloitte.com/ca/en/services/consulting/perspectives/the-ai-disrupted-supply-chain.html",
-      "source": "Deloitte Canada",
-      "date": "2026-11-02",
-      "why": "Argues that as agentic AI takes on routine forecasting, replenishment, and logistics decisions, supply chain leaders should redesign around decisions, spelling out what AI can do alone, what needs human oversight, and what stays human-controlled.",
-      "tags": [
-        "industries",
-        "ind-manufacturing",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-manufacturing",
-      "added": "2026-11-12"
     },
     {
       "id": "ind-255735a219",
@@ -2412,6 +2414,39 @@
       "added": "2026-11-09",
       "archived_date": "2026-12-16",
       "archived_from": "industries"
+    },
+    {
+      "title": "Four Habits of Tech-Savvy Leaders",
+      "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+      "source": "MIT Sloan Management Review (Melissa Swift)",
+      "date": "2026-11-24",
+      "why": "Four habits for keeping up with AI without chasing every trend: learn from more than one kind of source, talk with people who use the tools, try them in low-stakes ways, and keep a balanced view of what they can and cannot do.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-11-27",
+      "archived_date": "2026-12-17",
+      "archived_from": "this_week"
+    },
+    {
+      "id": "ind-1fb63aa3d6",
+      "title": "The AI-disrupted supply chain organization",
+      "url": "https://www.deloitte.com/ca/en/services/consulting/perspectives/the-ai-disrupted-supply-chain.html",
+      "source": "Deloitte Canada",
+      "date": "2026-11-02",
+      "why": "Argues that as agentic AI takes on routine forecasting, replenishment, and logistics decisions, supply chain leaders should redesign around decisions, spelling out what AI can do alone, what needs human oversight, and what stays human-controlled.",
+      "tags": [
+        "industries",
+        "ind-manufacturing",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-manufacturing",
+      "added": "2026-11-12",
+      "archived_date": "2026-12-17",
+      "archived_from": "industries"
     }
   ],
   "dropped_links": [
@@ -2450,6 +2485,10 @@
     {
       "url": "https://www.ema.europa.eu/en/about-us/how-we-work/big-data/artificial-intelligence",
       "reason": "HTTP 301 on 2026-11-20. Item kept; URL updated to https://www.ema.europa.eu/en/about-us/how-we-work/data-regulation-big-data-other-sources/artificial-intelligence."
+    },
+    {
+      "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
+      "reason": "HTTP 301 on 2026-12-17 to FDA's renamed page. Item kept (same id); URL and title updated to https://www.fda.gov/medical-devices/digital-health-center-excellence/super-intelligence-enabled-medical-devices (\"Super Intelligence-Enabled Medical Devices\")."
     }
   ]
 }
