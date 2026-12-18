@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -831,6 +831,40 @@
       "subgroup": "commercial",
       "new": true,
       "added": "2026-12-12"
+    },
+    {
+      "title": "2027 Life Sciences Outlook",
+      "url": "https://www.deloitte.com/us/en/insights/industry/health-care/life-sciences-and-health-care-industry-outlooks/2027-life-sciences-executive-outlook.html",
+      "source": "Deloitte Insights (Deloitte Center for Health Solutions)",
+      "date": "2026-12-17",
+      "why": "Survey of 300 biopharma and medtech executives finds only 28% integrate AI across workflows with clear governance, while 80% say planning for pricing and policy shifts now matters as much as commercial strategy.",
+      "tags": [
+        "healthcare",
+        "pharma-commercial",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "commercial",
+      "id": "healthcare-5b59f59fc7",
+      "new": true,
+      "added": "2026-12-18"
+    },
+    {
+      "title": "AMA establishes core elements for healthcare AI regulatory sandboxes",
+      "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-establishes-core-elements-healthcare-ai-regulatory-sandboxes",
+      "source": "American Medical Association",
+      "date": "2026-12-15",
+      "why": "Sets out six core governance and evaluation principles for state healthcare AI regulatory sandboxes so clinical evidence, physician oversight, and patient protections stay central as states test new rules.",
+      "tags": [
+        "healthcare",
+        "healthcare-regulatory",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "regulatory",
+      "id": "healthcare-d66b21e987",
+      "new": true,
+      "added": "2026-12-18"
     }
   ],
   "industry_groups": [
@@ -1161,6 +1195,24 @@
       "added": "2026-11-19"
     },
     {
+      "id": "ind-a262b3b419",
+      "title": "Future of Professionals Report 2026",
+      "url": "https://www.thomsonreuters.com/en/institute/future-of-professionals-2026/report",
+      "source": "Thomson Reuters Institute",
+      "date": "2026-12-14",
+      "why": "Survey of legal, tax, accounting, and risk professionals finds 74% now use AI several times a week, yet 41% still lack domain-specific tools and shadow AI fills the gap when firms skip workflow redesign.",
+      "tags": [
+        "industries",
+        "ind-proservices",
+        "managers",
+        "leadership",
+        "smb"
+      ],
+      "subgroup": "ind-proservices",
+      "new": true,
+      "added": "2026-12-18"
+    },
+    {
       "id": "ind-7b5ef82ecc",
       "title": "Spotlight: Small Business Radar for 2027",
       "url": "https://www.uschamber.com/small-business/small-business-index-q4-2026/spotlight-small-business-radar-for-2027",
@@ -1225,22 +1277,6 @@
       ],
       "subgroup": "ind-proservices",
       "added": "2026-11-20"
-    },
-    {
-      "id": "ind-617ad58fe1",
-      "title": "Confident in Their Business, Cautious About the Economy: The State of Small Business 2026",
-      "url": "https://gusto.com/resources/gusto-insights/state-of-small-business-2026",
-      "source": "Gusto Insights",
-      "date": "2026-11-12",
-      "why": "A survey of 1,731 owners of businesses under 25 employees on how AI use is spreading (most in professional services), how few have an AI policy yet, and which tasks owners are comfortable letting AI handle with limited review.",
-      "tags": [
-        "industries",
-        "ind-proservices",
-        "managers",
-        "smb"
-      ],
-      "subgroup": "ind-proservices",
-      "added": "2026-11-13"
     },
     {
       "id": "ind-04eb36f62b",
@@ -2446,6 +2482,24 @@
       "subgroup": "ind-manufacturing",
       "added": "2026-11-12",
       "archived_date": "2026-12-17",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-617ad58fe1",
+      "title": "Confident in Their Business, Cautious About the Economy: The State of Small Business 2026",
+      "url": "https://gusto.com/resources/gusto-insights/state-of-small-business-2026",
+      "source": "Gusto Insights",
+      "date": "2026-11-12",
+      "why": "A survey of 1,731 owners of businesses under 25 employees on how AI use is spreading (most in professional services), how few have an AI policy yet, and which tasks owners are comfortable letting AI handle with limited review.",
+      "tags": [
+        "industries",
+        "ind-proservices",
+        "managers",
+        "smb"
+      ],
+      "subgroup": "ind-proservices",
+      "added": "2026-11-13",
+      "archived_date": "2026-12-18",
       "archived_from": "industries"
     }
   ],
