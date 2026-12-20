@@ -3,12 +3,26 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "A look back at the year in research on AI and work",
+      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/a-look-back-year-research-ai-and-work",
+      "source": "MIT Sloan (Sara Brown)",
+      "date": "2026-12-14",
+      "why": "Synthesizes MIT Sloan's 2026 research on agentic AI in workflows, the AI Decision Matrix for deciding when humans must lead, and how to prevent dependency from eroding critical thinking.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-12-20",
+      "new": true
+    },
     {
       "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
       "url": "https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
@@ -79,19 +93,6 @@
         "aspiring"
       ],
       "added": "2026-12-04"
-    },
-    {
-      "title": "How to redesign management for the agentic enterprise",
-      "url": "https://www.deloitte.com/ca/en/services/consulting/perspectives/redesigning-management-layers-for-ai.html",
-      "source": "Deloitte Canada",
-      "date": "2026-11-05",
-      "why": "Argues that as AI makes information easier to reach, the judgment, accountability, and coordination managers provide matter more, and suggests redesigning management roles around outcomes and decisions.",
-      "tags": [
-        "leadership",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-11-29"
     }
   ],
   "workflows": [
@@ -1341,6 +1342,23 @@
       "added": "2026-11-21"
     },
     {
+      "id": "ind-704cd890a5",
+      "title": "Gartner Identifies Seven AI Themes Every Chief Sales Officer Must Navigate",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-identifies-seven-ai-themes-every-chief-sales-officer-must-navigate",
+      "source": "Gartner (Q&A with Robert Blaisdell)",
+      "date": "2026-12-09",
+      "why": "Groups seven AI priorities for sales leaders into immediate actions (redesigning seller roles and naming a human owner with review standards for every active AI agent), 18-month governance and investment moves, and longer-term shifts to monitor.",
+      "tags": [
+        "industries",
+        "ind-sales",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-sales",
+      "added": "2026-12-20",
+      "new": true
+    },
+    {
       "id": "ind-6b2ccf4390",
       "title": "The 2027 Revenue Agenda: Moving the AI Focus from Productivity to Proof of Value",
       "url": "https://www.bcg.com/publications/2026/cros-turning-ai-into-sales-growth",
@@ -1362,22 +1380,6 @@
       "source": "Bain & Company",
       "date": "2025-09-23",
       "why": "Why sales teams lag other functions on AI, and how to start: pick one or two process-ready areas like prospecting, clean the data, and redesign the workflow.",
-      "tags": [
-        "industries",
-        "ind-sales",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-sales",
-      "added": "2026-11-09"
-    },
-    {
-      "id": "ind-33c8be9f56",
-      "title": "How Successful Sales Teams Are Embracing Agentic AI",
-      "url": "https://hbr.org/2025/09/how-successful-sales-teams-are-embracing-agentic-ai",
-      "source": "Harvard Business Review",
-      "date": "2025-09-15",
-      "why": "What changes when AI agents work alongside reps to find, nurture, and close deals, and what managers should still own.",
       "tags": [
         "industries",
         "ind-sales",
@@ -1465,7 +1467,6 @@
         "managers"
       ],
       "subgroup": "ind-sales",
-      "new": true,
       "added": "2026-12-13"
     }
   ],
@@ -2534,6 +2535,39 @@
       "added": "2026-11-29",
       "archived_date": "2026-12-19",
       "archived_from": "this_week"
+    },
+    {
+      "title": "How to redesign management for the agentic enterprise",
+      "url": "https://www.deloitte.com/ca/en/services/consulting/perspectives/redesigning-management-layers-for-ai.html",
+      "source": "Deloitte Canada",
+      "date": "2026-11-05",
+      "why": "Argues that as AI makes information easier to reach, the judgment, accountability, and coordination managers provide matter more, and suggests redesigning management roles around outcomes and decisions.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-11-29",
+      "archived_date": "2026-12-20",
+      "archived_from": "this_week"
+    },
+    {
+      "id": "ind-33c8be9f56",
+      "title": "How Successful Sales Teams Are Embracing Agentic AI",
+      "url": "https://hbr.org/2025/09/how-successful-sales-teams-are-embracing-agentic-ai",
+      "source": "Harvard Business Review",
+      "date": "2025-09-15",
+      "why": "What changes when AI agents work alongside reps to find, nurture, and close deals, and what managers should still own.",
+      "tags": [
+        "industries",
+        "ind-sales",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-sales",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-20",
+      "archived_from": "industries"
     }
   ],
   "dropped_links": [
