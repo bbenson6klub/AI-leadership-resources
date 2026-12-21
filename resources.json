@@ -3,12 +3,26 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
+      "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
+      "source": "Harvard Business Review (Annika Steiber, David J. Teece, Honorio J. Padrón III)",
+      "date": "2026-12-16",
+      "why": "Explains why bolting AI onto legacy org charts stalls value—and how leaders can redesign decision rights, coordination, and team structure so faster intelligence turns into execution.",
+      "tags": [
+        "leadership",
+        "workflows",
+        "managers"
+      ],
+      "added": "2026-12-21",
+      "new": true
+    },
     {
       "title": "A look back at the year in research on AI and work",
       "url": "https://mitsloan.mit.edu/ideas-made-to-matter/a-look-back-year-research-ai-and-work",
@@ -79,20 +93,6 @@
         "aspiring"
       ],
       "added": "2026-12-06"
-    },
-    {
-      "title": "Research: How Companies Are Organizing Work Around Agents",
-      "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
-      "source": "Harvard Business Review (Johnston, Holtz, Richmond, Ong, Tambe, Satcher, Chatterji)",
-      "date": "2026-12-03",
-      "why": "Draws on usage data and company examples to show that getting value from AI agents depends on giving them access to the right systems, letting people experiment, and changing how teams coordinate, not just switching a tool on.",
-      "tags": [
-        "workflows",
-        "leadership",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-12-04"
     }
   ],
   "workflows": [
@@ -865,6 +865,23 @@
       "id": "healthcare-d66b21e987",
       "new": true,
       "added": "2026-12-18"
+    },
+    {
+      "id": "healthcare-7b04958943",
+      "title": "FSMB Workgroup on the Regulation of AI in the Practice of Medicine: Report and Recommendations",
+      "url": "https://www.fsmb.org/siteassets/ai/draft-clinical-ai-recommendations.pdf",
+      "source": "Federation of State Medical Boards (FSMB)",
+      "date": "2026-12-08",
+      "why": "Draft state-medical-board framework setting clear boundaries for autonomous clinical AI, disclosure and consent, continuous monitoring, and role-based accountability across clinicians, health systems, and developers.",
+      "tags": [
+        "healthcare",
+        "healthcare-regulatory",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "regulatory",
+      "added": "2026-12-21",
+      "new": true
     }
   ],
   "industry_groups": [
@@ -912,6 +929,23 @@
     }
   ],
   "industries": [
+    {
+      "id": "ind-519062242c",
+      "title": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA",
+      "url": "https://bipartisanpolicy.org/report/modernizing-fda-oversight-of-clinical-ai-recommendations-for-congress-and-the-fda/",
+      "source": "Bipartisan Policy Center (Allison Kwon, Maya Sandalow)",
+      "date": "2026-12-10",
+      "why": "Roadmap ahead of 2027 MDUFA reauthorization covering which generative AI tools qualify as medical devices, predetermined change control plans, regulatory sandboxes, and real-world post-market monitoring.",
+      "tags": [
+        "industries",
+        "ind-medtech",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-medtech",
+      "added": "2026-12-21",
+      "new": true
+    },
     {
       "id": "ind-7928cec166",
       "title": "A Clinical Super Intelligence Roadmap: Better Answers, Faster Care, and Lower Costs",
@@ -964,21 +998,6 @@
       "source": "Deloitte",
       "date": "2025-11-20",
       "why": "Walks through where AI agents could help in medtech, from contracting and pricing to field service and commercial content, and where people still need to decide.",
-      "tags": [
-        "industries",
-        "ind-medtech",
-        "managers"
-      ],
-      "subgroup": "ind-medtech",
-      "added": "2026-11-09"
-    },
-    {
-      "id": "ind-672f848203",
-      "title": "Tips to Overcome AI Medical Device Reimbursement Woes",
-      "url": "https://www.mddionline.com/artificial-intelligence/tips-to-overcome-ai-medical-device-reimbursement-woes",
-      "source": "MD+DI",
-      "date": "2025-11-19",
-      "why": "A founder's lessons on getting coverage, coding, and payment for an AI-enabled device, and why to talk to FDA, CMS, and payers early.",
       "tags": [
         "industries",
         "ind-medtech",
@@ -2567,6 +2586,39 @@
       "subgroup": "ind-sales",
       "added": "2026-11-09",
       "archived_date": "2026-12-20",
+      "archived_from": "industries"
+    },
+    {
+      "title": "Research: How Companies Are Organizing Work Around Agents",
+      "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
+      "source": "Harvard Business Review (Johnston, Holtz, Richmond, Ong, Tambe, Satcher, Chatterji)",
+      "date": "2026-12-03",
+      "why": "Draws on usage data and company examples to show that getting value from AI agents depends on giving them access to the right systems, letting people experiment, and changing how teams coordinate, not just switching a tool on.",
+      "tags": [
+        "workflows",
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-12-04",
+      "archived_date": "2026-12-21",
+      "archived_from": "this_week"
+    },
+    {
+      "id": "ind-672f848203",
+      "title": "Tips to Overcome AI Medical Device Reimbursement Woes",
+      "url": "https://www.mddionline.com/artificial-intelligence/tips-to-overcome-ai-medical-device-reimbursement-woes",
+      "source": "MD+DI",
+      "date": "2025-11-19",
+      "why": "A founder's lessons on getting coverage, coding, and payment for an AI-enabled device, and why to talk to FDA, CMS, and payers early.",
+      "tags": [
+        "industries",
+        "ind-medtech",
+        "managers"
+      ],
+      "subgroup": "ind-medtech",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-21",
       "archived_from": "industries"
     }
   ],
