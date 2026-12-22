@@ -3,12 +3,26 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-22",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "source": "One Useful Thing (Ethan Mollick)",
+      "date": "2026-12-21",
+      "why": "Walks through large projects handed to the newest AI models, and suggests picking work you know well enough to judge, asking for the whole thing, and watching which choices the AI makes on its own.",
+      "tags": [
+        "workflows",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-12-22",
+      "new": true
+    },
     {
       "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
       "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
@@ -78,21 +92,7 @@
         "managers",
         "aspiring"
       ],
-      "new": true,
       "added": "2026-12-15"
-    },
-    {
-      "title": "AI Makes Individuals Faster but Teams Slower",
-      "url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
-      "source": "Harvard Business Review (Ron Friedman)",
-      "date": "2026-12-02",
-      "why": "Shows how AI output can pile review and messaging work onto teammates, and what managers can do so individual speed doesn't slow the whole team.",
-      "tags": [
-        "leadership",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-12-06"
     }
   ],
   "workflows": [
@@ -882,6 +882,23 @@
       "subgroup": "regulatory",
       "added": "2026-12-21",
       "new": true
+    },
+    {
+      "title": "How pharma can turn isolated AI gains into P&L value",
+      "url": "https://www.zs.com/insights/zs-valuation-of-ai-for-pharma",
+      "source": "ZS",
+      "date": "2026-12-15",
+      "why": "Compares where AI tends to pay back sooner (commercial and access work) and later (R&D and manufacturing), and helps leaders decide which workflows to tune and which to redesign.",
+      "tags": [
+        "healthcare",
+        "pharma-commercial",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "commercial",
+      "id": "healthcare-74763fe564",
+      "new": true,
+      "added": "2026-12-22"
     }
   ],
   "industry_groups": [
@@ -1005,21 +1022,6 @@
       ],
       "subgroup": "ind-medtech",
       "added": "2026-11-09"
-    },
-    {
-      "id": "ind-7f80946b09",
-      "title": "2027 Insurance Outlook",
-      "url": "https://www.deloitte.com/global/en/insights/industry/financial-services/financial-services-industry-outlooks/insurance-industry-outlook.html",
-      "source": "Deloitte Insights",
-      "date": "2026-11-12",
-      "why": "Describes how insurers can move AI into underwriting, claims, and adviser work, and why leaders need to track the cost and decide which tasks stay with people.",
-      "tags": [
-        "industries",
-        "ind-finance",
-        "managers"
-      ],
-      "subgroup": "ind-finance",
-      "added": "2026-11-17"
     },
     {
       "id": "ind-df5f3812c7",
@@ -1454,7 +1456,6 @@
         "leadership"
       ],
       "subgroup": "ind-finance",
-      "new": true,
       "added": "2026-12-15"
     },
     {
@@ -1487,6 +1488,23 @@
       ],
       "subgroup": "ind-sales",
       "added": "2026-12-13"
+    },
+    {
+      "id": "ind-37ad47922b",
+      "title": "Navigating Agentic AI Adoption in Insurance",
+      "url": "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance",
+      "source": "The Geneva Association (Anja Grujovic-Vischer)",
+      "date": "2026-12-10",
+      "why": "A survey of 53 insurers shows where AI agents are in use, why most adopters still require human approval at set checkpoints, and why productivity gains have come before cost savings.",
+      "tags": [
+        "industries",
+        "ind-finance",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-finance",
+      "new": true,
+      "added": "2026-12-22"
     }
   ],
   "videos": [
@@ -2619,6 +2637,38 @@
       "subgroup": "ind-medtech",
       "added": "2026-11-09",
       "archived_date": "2026-12-21",
+      "archived_from": "industries"
+    },
+    {
+      "title": "AI Makes Individuals Faster but Teams Slower",
+      "url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
+      "source": "Harvard Business Review (Ron Friedman)",
+      "date": "2026-12-02",
+      "why": "Shows how AI output can pile review and messaging work onto teammates, and what managers can do so individual speed doesn't slow the whole team.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-12-06",
+      "archived_date": "2026-12-22",
+      "archived_from": "this_week"
+    },
+    {
+      "id": "ind-7f80946b09",
+      "title": "2027 Insurance Outlook",
+      "url": "https://www.deloitte.com/global/en/insights/industry/financial-services/financial-services-industry-outlooks/insurance-industry-outlook.html",
+      "source": "Deloitte Insights",
+      "date": "2026-11-12",
+      "why": "Describes how insurers can move AI into underwriting, claims, and adviser work, and why leaders need to track the cost and decide which tasks stay with people.",
+      "tags": [
+        "industries",
+        "ind-finance",
+        "managers"
+      ],
+      "subgroup": "ind-finance",
+      "added": "2026-11-17",
+      "archived_date": "2026-12-22",
       "archived_from": "industries"
     }
   ],
