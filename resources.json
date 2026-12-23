@@ -3,12 +3,26 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
   },
   "this_week": [
+    {
+      "title": "2026 in Charts: How Data Told the AI Story",
+      "url": "https://www.bain.com/insights/2026-in-charts-how-data-told-the-ai-story-interactive/",
+      "source": "Bain & Company",
+      "date": "2026-12-22",
+      "why": "A quick visual recap of Bain's 2026 research on AI and jobs, consumer trust, and unbudgeted agent costs. Useful background for 2027 planning conversations; most figures come from Bain's own surveys and models.",
+      "tags": [
+        "leadership",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-12-23",
+      "new": true
+    },
     {
       "title": "Machines I Built in My Sleep",
       "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
@@ -79,20 +93,6 @@
       ],
       "new": true,
       "added": "2026-12-17"
-    },
-    {
-      "title": "Fit for the race: The anatomy of an AI-native organization",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
-      "source": "McKinsey (Krivkovich, Weddle, Mahadevan, Roberts, Welchman, Bäckström Twallin)",
-      "date": "2026-12-07",
-      "why": "Compares how companies built around AI are staffed, with fewer managers running wider teams and more senior specialists, and suggests leaders study the work activity by activity and protect entry-level learning before cutting layers or support roles.",
-      "tags": [
-        "leadership",
-        "workflows",
-        "managers",
-        "aspiring"
-      ],
-      "added": "2026-12-15"
     }
   ],
   "workflows": [
@@ -899,6 +899,22 @@
       "id": "healthcare-74763fe564",
       "new": true,
       "added": "2026-12-22"
+    },
+    {
+      "title": "From Pilot to Practice: 2026 State and Federal Health AI Policy Year in Review",
+      "url": "https://www.manatt.com/insights/white-papers/2026/from-pilot-to-practice-2026-state-and-federal-health-ai-policy-year-in-review",
+      "source": "Manatt, Phelps & Phillips, LLP (Randi Seigel, Jared Augenstein, and colleagues)",
+      "date": "2026-12-17",
+      "why": "Sums up a year of state health AI laws and federal agency moves, including chatbot disclosure, clinical AI rules, and Medicare payment, and lists what to watch in 2027.",
+      "tags": [
+        "healthcare",
+        "healthcare-regulatory",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "regulatory",
+      "added": "2026-12-23",
+      "new": true
     }
   ],
   "industry_groups": [
@@ -1056,6 +1072,23 @@
       "added": "2026-12-01"
     },
     {
+      "id": "ind-aa776da407",
+      "title": "AI could reshape corporate-level retail employment beyond job cuts",
+      "url": "https://www.emarketer.com/content/ai-could-reshape-corporate-level-retail-employment-beyond-job-cuts",
+      "source": "EMARKETER (Karen Jacobs)",
+      "date": "2026-12-21",
+      "why": "Looks at how retailers are changing headcount and roles as AI takes on more tasks, and suggests deciding which tasks to automate first and extending AI training to frontline staff.",
+      "tags": [
+        "industries",
+        "ind-retail",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-retail",
+      "added": "2026-12-23",
+      "new": true
+    },
+    {
       "id": "ind-0c58d03e32",
       "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week",
       "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
@@ -1117,22 +1150,6 @@
       ],
       "subgroup": "ind-retail",
       "added": "2026-11-18"
-    },
-    {
-      "id": "ind-1b757fe3db",
-      "title": "State of AI in retail and CPG",
-      "url": "https://www.deloitte.com/us/en/industries/consumer/articles/state-of-ai-adoption-in-retail-cpg-executive-survey.html",
-      "source": "Deloitte",
-      "date": "2026-06-18",
-      "why": "A survey of 200 consumer-sector executives that found high conviction but uneven execution. Quick benchmark for where your team stands.",
-      "tags": [
-        "industries",
-        "ind-retail",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-retail",
-      "added": "2026-11-09"
     },
     {
       "id": "ind-ae092fea5e",
@@ -1247,7 +1264,6 @@
         "smb"
       ],
       "subgroup": "ind-proservices",
-      "new": true,
       "added": "2026-12-16"
     },
     {
@@ -2669,6 +2685,41 @@
       "subgroup": "ind-finance",
       "added": "2026-11-17",
       "archived_date": "2026-12-22",
+      "archived_from": "industries"
+    },
+    {
+      "id": "week-4f4e165cef",
+      "title": "Fit for the race: The anatomy of an AI-native organization",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+      "source": "McKinsey (Krivkovich, Weddle, Mahadevan, Roberts, Welchman, Bäckström Twallin)",
+      "date": "2026-12-07",
+      "why": "Compares how companies built around AI are staffed, with fewer managers running wider teams and more senior specialists, and suggests leaders study the work activity by activity and protect entry-level learning before cutting layers or support roles.",
+      "tags": [
+        "leadership",
+        "workflows",
+        "managers",
+        "aspiring"
+      ],
+      "added": "2026-12-15",
+      "archived_date": "2026-12-23",
+      "archived_from": "this_week"
+    },
+    {
+      "id": "ind-1b757fe3db",
+      "title": "State of AI in retail and CPG",
+      "url": "https://www.deloitte.com/us/en/industries/consumer/articles/state-of-ai-adoption-in-retail-cpg-executive-survey.html",
+      "source": "Deloitte",
+      "date": "2026-06-18",
+      "why": "A survey of 200 consumer-sector executives that found high conviction but uneven execution. Quick benchmark for where your team stands.",
+      "tags": [
+        "industries",
+        "ind-retail",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-retail",
+      "added": "2026-11-09",
+      "archived_date": "2026-12-23",
       "archived_from": "industries"
     }
   ],
