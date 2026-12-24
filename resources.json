@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -91,7 +91,6 @@
         "managers",
         "aspiring"
       ],
-      "new": true,
       "added": "2026-12-17"
     }
   ],
@@ -915,6 +914,22 @@
       "subgroup": "regulatory",
       "added": "2026-12-23",
       "new": true
+    },
+    {
+      "title": "ISPOR Europe 2026 Key Takeaways: Explore the First JCA Reports, Rethinking value in HTA and AI Developments in HEOR",
+      "url": "https://www.costellomedical.com/news-and-views/articles-publications/ispor-europe-2026-key-takeaways/",
+      "source": "Costello Medical",
+      "date": "2026-12-15",
+      "why": "A conference recap for market access and HEOR teams. The AI section covers NICE's draft framework and practical ground rules: trace every output to its source and approver, check it against a known standard, and keep experts in charge at each step.",
+      "tags": [
+        "healthcare",
+        "pharma-commercial",
+        "managers"
+      ],
+      "subgroup": "commercial",
+      "id": "healthcare-e487bbaf21",
+      "new": true,
+      "added": "2026-12-24"
     }
   ],
   "industry_groups": [
@@ -1165,7 +1180,6 @@
         "workflows"
       ],
       "subgroup": "ind-manufacturing",
-      "new": true,
       "added": "2026-12-17"
     },
     {
@@ -1199,38 +1213,6 @@
       ],
       "subgroup": "ind-manufacturing",
       "added": "2026-11-26"
-    },
-    {
-      "id": "ind-96276e8a35",
-      "title": "Delivering the agentic supply chain",
-      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/operations-blog/delivering-the-agentic-supply-chain",
-      "source": "McKinsey",
-      "date": "2026-11-17",
-      "why": "Shows supply chain leaders where an agent can carry a plan through to action, and where a person still sets the limits and handles the exceptions.",
-      "tags": [
-        "industries",
-        "ind-manufacturing",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-manufacturing",
-      "added": "2026-11-19"
-    },
-    {
-      "id": "ind-1b92a45096",
-      "title": "2027 Manufacturing Industry Outlook",
-      "url": "https://www.deloitte.com/global/en/insights/industry/manufacturing-industrial-products/manufacturing-industry-outlook.html",
-      "source": "Deloitte Insights",
-      "date": "2026-11-17",
-      "why": "A 2027 briefing for plant and supply chain leaders on scaling AI past pilots: who owns the decision, which data a workflow actually needs, and how floor roles may change.",
-      "tags": [
-        "industries",
-        "ind-manufacturing",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-manufacturing",
-      "added": "2026-11-19"
     },
     {
       "id": "ind-a262b3b419",
@@ -1521,6 +1503,40 @@
       "subgroup": "ind-finance",
       "new": true,
       "added": "2026-12-22"
+    },
+    {
+      "id": "ind-47c6018119",
+      "title": "Physical AI: How to tap human know-how on the factory floor",
+      "url": "https://www.imd.org/ibyimd/artificial-intelligence/physical-ai-how-to-tap-human-know-how-on-the-factory-floor/",
+      "source": "I by IMD (Kazuo Ichijo, Yunfei Feng)",
+      "date": "2026-12-17",
+      "why": "Uses examples from Japanese manufacturers to show how plants can capture what veteran technicians know before they retire, and why training your own engineers in data science can work better than handing the job to outside developers.",
+      "tags": [
+        "industries",
+        "ind-manufacturing",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-manufacturing",
+      "new": true,
+      "added": "2026-12-24"
+    },
+    {
+      "id": "ind-10fa7478ac",
+      "title": "To Make AI Agents Work in Supply Chains, Start with Decisions",
+      "url": "https://www.bcg.com/publications/2026/ai-agents-supply-chain-decisions",
+      "source": "BCG",
+      "date": "2026-12-08",
+      "why": "Suggests listing the decisions that matter, such as whether to expedite a shipment, then choosing for each one whether a simple rule, a prediction model, an AI agent, or a person should make the call.",
+      "tags": [
+        "industries",
+        "ind-manufacturing",
+        "managers",
+        "workflows"
+      ],
+      "subgroup": "ind-manufacturing",
+      "new": true,
+      "added": "2026-12-24"
     }
   ],
   "videos": [
@@ -2720,6 +2736,42 @@
       "subgroup": "ind-retail",
       "added": "2026-11-09",
       "archived_date": "2026-12-23",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-1b92a45096",
+      "title": "2027 Manufacturing Industry Outlook",
+      "url": "https://www.deloitte.com/global/en/insights/industry/manufacturing-industrial-products/manufacturing-industry-outlook.html",
+      "source": "Deloitte Insights",
+      "date": "2026-11-17",
+      "why": "A 2027 briefing for plant and supply chain leaders on scaling AI past pilots: who owns the decision, which data a workflow actually needs, and how floor roles may change.",
+      "tags": [
+        "industries",
+        "ind-manufacturing",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-manufacturing",
+      "added": "2026-11-19",
+      "archived_date": "2026-12-24",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-96276e8a35",
+      "title": "Delivering the agentic supply chain",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/operations-blog/delivering-the-agentic-supply-chain",
+      "source": "McKinsey",
+      "date": "2026-11-17",
+      "why": "Shows supply chain leaders where an agent can carry a plan through to action, and where a person still sets the limits and handles the exceptions.",
+      "tags": [
+        "industries",
+        "ind-manufacturing",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-manufacturing",
+      "added": "2026-11-19",
+      "archived_date": "2026-12-24",
       "archived_from": "industries"
     }
   ],
