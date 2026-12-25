@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -248,6 +248,20 @@
     }
   ],
   "smb": [
+    {
+      "id": "smb-097a025626",
+      "title": "From Experiment to Habit: Small Businesses Are Deepening AI Use and Extending their Competitive Advantage",
+      "url": "https://gusto.com/resources/gusto-insights/smb-ai-use-2026",
+      "source": "Gusto (Aaron Terrazas, Nich Tremper)",
+      "date": "2026-12-15",
+      "why": "A survey of 1,731 owners with 25 or fewer employees shows which tasks they hand to AI first, how use widens with experience, and why know-how is a bigger hurdle than cost. Respondents are all Gusto customers.",
+      "tags": [
+        "smb",
+        "managers"
+      ],
+      "new": true,
+      "added": "2026-12-25"
+    },
     {
       "title": "New Phase of Exploration: AI Usage and Workforce impact in Small Businesses",
       "url": "https://www.cfib-fcei.ca/en/research-economic-analysis/new-phase-of-exploration-ai-usage-and-workforce-impact-in-small-businesses",
@@ -845,7 +859,6 @@
       ],
       "subgroup": "commercial",
       "id": "healthcare-5b59f59fc7",
-      "new": true,
       "added": "2026-12-18"
     },
     {
@@ -862,7 +875,6 @@
       ],
       "subgroup": "regulatory",
       "id": "healthcare-d66b21e987",
-      "new": true,
       "added": "2026-12-18"
     },
     {
@@ -1229,7 +1241,6 @@
         "smb"
       ],
       "subgroup": "ind-proservices",
-      "new": true,
       "added": "2026-12-18"
     },
     {
@@ -1263,23 +1274,6 @@
       ],
       "subgroup": "ind-proservices",
       "added": "2026-11-27"
-    },
-    {
-      "id": "ind-f67974b74b",
-      "title": "The Hidden Costs of Delegating to AI",
-      "url": "https://hbr.org/2026/11/the-hidden-costs-of-delegating-to-ai",
-      "source": "Harvard Business Review (Nitin Nohria and Hélène Hannecart)",
-      "date": "2026-11-11",
-      "why": "Four accounting firms sped up tax preparation with AI, but review, incentives, and how junior staff learn the work still had to change before the firm gained much.",
-      "tags": [
-        "industries",
-        "ind-proservices",
-        "managers",
-        "leadership",
-        "smb"
-      ],
-      "subgroup": "ind-proservices",
-      "added": "2026-11-20"
     },
     {
       "id": "ind-678b2ef1cc",
@@ -1537,6 +1531,23 @@
       "subgroup": "ind-manufacturing",
       "new": true,
       "added": "2026-12-24"
+    },
+    {
+      "id": "ind-2df02fccdd",
+      "title": "The AI Law Professor: When the year behind foreshadows the year ahead",
+      "url": "https://www.thomsonreuters.com/en/institute/articles/ai-law-professor-year-ahead",
+      "source": "Thomson Reuters Institute (Tom Martin)",
+      "date": "2026-12-21",
+      "why": "A year-end column for law firms with lessons other advisory firms can borrow: ask AI for a map of the options before a draft, budget for AI as an investment, and check what goes into the tool as well as what comes out.",
+      "tags": [
+        "industries",
+        "ind-proservices",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-proservices",
+      "new": true,
+      "added": "2026-12-25"
     }
   ],
   "videos": [
@@ -2772,6 +2783,25 @@
       "subgroup": "ind-manufacturing",
       "added": "2026-11-19",
       "archived_date": "2026-12-24",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-f67974b74b",
+      "title": "The Hidden Costs of Delegating to AI",
+      "url": "https://hbr.org/2026/11/the-hidden-costs-of-delegating-to-ai",
+      "source": "Harvard Business Review (Nitin Nohria and Hélène Hannecart)",
+      "date": "2026-11-11",
+      "why": "Four accounting firms sped up tax preparation with AI, but review, incentives, and how junior staff learn the work still had to change before the firm gained much.",
+      "tags": [
+        "industries",
+        "ind-proservices",
+        "managers",
+        "leadership",
+        "smb"
+      ],
+      "subgroup": "ind-proservices",
+      "added": "2026-11-20",
+      "archived_date": "2026-12-25",
       "archived_from": "industries"
     }
   ],
