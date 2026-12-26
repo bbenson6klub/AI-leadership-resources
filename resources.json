@@ -3,7 +3,7 @@
     "title": "Practical AI. Better Leadership.",
     "tagline": "Work smarter. Lead with clarity.",
     "intro": "A living library of useful, free resources for team leaders, aspiring managers, and small-business owners who want practical AI and clearer leadership—not hype.",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "timezone_note": "America/Chicago",
     "x_profile": "https://x.com/BBenson6",
     "bio": "Practical AI for better leadership. Workflows, prompts, and ideas for team leaders, aspiring managers, and small-business owners."
@@ -76,8 +76,7 @@
         "managers",
         "aspiring"
       ],
-      "added": "2026-12-19",
-      "new": true
+      "added": "2026-12-19"
     },
     {
       "title": "Rethinking Work Holistically Is the Key to Unlocking Results from AI",
@@ -1292,6 +1291,40 @@
       "added": "2026-11-20"
     },
     {
+      "id": "ind-b076820719",
+      "title": "Beyond the Tools: Building Critical AI Literacy Among Educators and Students",
+      "url": "https://steinhardt.nyu.edu/research-alliance/research/beyond-tools-building-critical-ai-literacy-among-educators-and-students",
+      "source": "Research Alliance for New York City Schools, NYU Steinhardt (Cheri Fancsali, Xia Li, Michelle Flores)",
+      "date": "2026-12",
+      "why": "A study of a New York City fellowship that gave more than 120 educators over 60 hours of AI training. Teachers reported large gains in understanding, and the main barrier to using it in class was time, not skill or materials, which is worth knowing before you plan staff training.",
+      "tags": [
+        "industries",
+        "ind-education",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-education",
+      "added": "2026-12-26",
+      "new": true
+    },
+    {
+      "id": "ind-9f3de5e1bc",
+      "title": "AI Toolkit for North Carolina Nonprofits: Understand, Choose, and Use AI Responsibly",
+      "url": "https://ncnonprofits.org/sites/default/files/files/2026-12/AIToolkit_AkilGore.pdf",
+      "source": "North Carolina Center for Nonprofits (Akil Gore)",
+      "date": "2026-12",
+      "why": "A nine-page starting guide for nonprofit staff, leaders, and boards: pick one manageable task, run a short trial, and judge each use of AI separately, from donor records to grant drafts. Useful outside North Carolina too.",
+      "tags": [
+        "industries",
+        "ind-education",
+        "managers",
+        "workflows"
+      ],
+      "subgroup": "ind-education",
+      "added": "2026-12-26",
+      "new": true
+    },
+    {
       "id": "ind-dbd56deb0e",
       "title": "Assessing students in an age of AI: Considerations for reshaping practice and policy in higher education",
       "url": "https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en/full-report.html",
@@ -1305,8 +1338,7 @@
         "leadership"
       ],
       "subgroup": "ind-education",
-      "added": "2026-12-19",
-      "new": true
+      "added": "2026-12-19"
     },
     {
       "id": "ind-04eb36f62b",
@@ -1322,37 +1354,6 @@
       ],
       "subgroup": "ind-education",
       "added": "2026-12-05"
-    },
-    {
-      "id": "ind-ee0f392224",
-      "title": "Putting AI Into Practice: Lessons from Educator-Led Pilots in California",
-      "url": "https://crpe.org/putting-ai-into-practice-lessons-from-educator-led-pilots-in-california/",
-      "source": "Center on Reinventing Public Education (CRPE)",
-      "date": "2026-11",
-      "why": "A grounded look at educator-led AI pilots: they took more time and work than expected, and early gains showed up as better judgment about when to use AI before measurable results.",
-      "tags": [
-        "industries",
-        "ind-education",
-        "managers"
-      ],
-      "subgroup": "ind-education",
-      "added": "2026-11-28"
-    },
-    {
-      "id": "ind-748c11519a",
-      "title": "Higher-Income Parents Use AI More and Encourage Their Children to Do the Same",
-      "url": "https://www.rand.org/pubs/research_reports/RRA4742-5.html",
-      "source": "RAND (Heather L. Schwartz and Melissa Kay Diliberti)",
-      "date": "2026-11-12",
-      "why": "National surveys of parents and teens find higher-income families using and encouraging AI for schoolwork more than others, and recommend that districts give families plain reasons not to let a chatbot do the first attempt.",
-      "tags": [
-        "industries",
-        "ind-education",
-        "managers",
-        "leadership"
-      ],
-      "subgroup": "ind-education",
-      "added": "2026-11-21"
     },
     {
       "id": "ind-704cd890a5",
@@ -2802,6 +2803,41 @@
       "subgroup": "ind-proservices",
       "added": "2026-11-20",
       "archived_date": "2026-12-25",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-748c11519a",
+      "title": "Higher-Income Parents Use AI More and Encourage Their Children to Do the Same",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4742-5.html",
+      "source": "RAND (Heather L. Schwartz and Melissa Kay Diliberti)",
+      "date": "2026-11-12",
+      "why": "National surveys of parents and teens find higher-income families using and encouraging AI for schoolwork more than others, and recommend that districts give families plain reasons not to let a chatbot do the first attempt.",
+      "tags": [
+        "industries",
+        "ind-education",
+        "managers",
+        "leadership"
+      ],
+      "subgroup": "ind-education",
+      "added": "2026-11-21",
+      "archived_date": "2026-12-26",
+      "archived_from": "industries"
+    },
+    {
+      "id": "ind-ee0f392224",
+      "title": "Putting AI Into Practice: Lessons from Educator-Led Pilots in California",
+      "url": "https://crpe.org/putting-ai-into-practice-lessons-from-educator-led-pilots-in-california/",
+      "source": "Center on Reinventing Public Education (CRPE)",
+      "date": "2026-11",
+      "why": "A grounded look at educator-led AI pilots: they took more time and work than expected, and early gains showed up as better judgment about when to use AI before measurable results.",
+      "tags": [
+        "industries",
+        "ind-education",
+        "managers"
+      ],
+      "subgroup": "ind-education",
+      "added": "2026-11-28",
+      "archived_date": "2026-12-26",
       "archived_from": "industries"
     }
   ],
